@@ -1,0 +1,53 @@
+[
+  {
+    "id": "841ea840-e04a-43b8-b4b1-9e69b5e11e4d",
+    "status": "ERRORED",
+    "platform": "ANDROID",
+    "error": {
+      "errorCode": "UNKNOWN_ERROR",
+      "message": "Unknown error. See logs of the Install dependencies build phase for more information."
+    },
+    "artifacts": {},
+    "fingerprint": {
+      "id": "019cea7b-788e-72ed-a3dd-a79a29da5d51",
+      "hash": "393e65aae82cf1f76dc03d61a63e20316cda7e61"
+    },
+    "initiatingActor": {
+      "id": "2c094e0d-4c45-42dc-9a31-2facb5cd3895",
+      "displayName": "kkinza"
+    },
+    "logFiles": [
+      "https://job-logs.eascdn.net/production/841ea840-e04a-43b8-b4b1-9e69b5e11e4d/1773460486550-100d5160-b1fb-47b6-aa21-7736b993d24e.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260314%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260314T035747Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=6d5b6a252768d476f5ce7d52c08bab830f056a8673170eada3a6f26e6cace77cbabb29d52937d6f04f06ccc6557299148a6b053c099dccfde965cc19c5112fc0e9256ce93d610d5adecb3ab88abb63409fc9d6cb0f76c1e61f11ddd5343f08589dc3eddc6d1fe360241581aaa65332fb6b3ee4f2673cba2ff28cc47d0b87f871ca4818f5c8b51161c8c7d1a292e83a3f8f9505d0ce970be25bcde4f30953b13600c24761da419c908fc4b3d24e0513e7800a16a090b4aa0127dd46b8342975bce115dc03b4b06374226ae94df83923318ac89192a8e0cfab751127af2bf24b4699045cd1acd5ffd9fc1daf74a416af64f3536665012b3c813cf5f6348aad87d2",
+      "https://job-logs.eascdn.net/production/841ea840-e04a-43b8-b4b1-9e69b5e11e4d/1773460486639-eb403fe9-feaa-4719-a16e-aafad16abd63.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260314%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260314T035747Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=70708f176fed1b95fc31a17bb3a9bdd97f3f77601cd64322e2e1e05827aceb559ec639c7e31d5e74cf2c0e7ab6892fe7d6d37f4625361fbac674440154177ec1b6014f8542bd4f553c289980c121e8f021ab52716c4e694dc8d8849f42611f84c0a780c8654c9f676de25fcbea1496183a0781927044395d4fb4a083f9d2513e24bf541f6443b7ed79ba4fd0c475a12ff36b8e4e82df5fd45c5c6ee5829a9d59665d1ee16543e22aeb5753cb2ac7a21c8c95a42fe268ab4592f0e0fbdb35226020ea8ba1926fc495539aec87fc40e334d8739d4ec369c22954809065ce9fd6d3a6dc801447880421bbd938549394971804c90b52cb8a50245982c5e08936a716",
+      "https://job-logs.eascdn.net/production/841ea840-e04a-43b8-b4b1-9e69b5e11e4d/1773460486867-d8e11a81-d79b-43b8-907b-dd6d5900333d.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260314%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260314T035747Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=b48ba4bb7b7155daf71242dc770fae83d9d76081bc5d3b121e2a79e39ff558deabdb9c3e67f34c42aef8feb19696a49fcce9d28fa319e7a1c965d92ef1ca257882a02a709f710af357464eb08d6dcb5d3627853828b6542d2bd0509474b51e15e8ab3ccfa023530bf355e476a29d4d902357dfa946f8d41846b80bcf3f4f1e8c74a3c8f0f0d3fa7471bb59cae36f0c50cd34d6f26a84b3efd78c380ac138b3880d41e822d555fa5411c35bc4efdad86dae26d3ee36aa659e135e31151a5ff27a6c504dc945f0a126bc098509661c1916f43b8ce4d9f2ef336f8569f1bef491c693de2a28c8a226e0341505ba5593256ee61604a23423fc6c73776ed6808dda6a",
+      "https://job-logs.eascdn.net/production/841ea840-e04a-43b8-b4b1-9e69b5e11e4d/1773460487027-178b6c3b-1e95-423b-a1dc-fe18ccb4276a.txt?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=www-production%40exponentjs.iam.gserviceaccount.com%2F20260314%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260314T035747Z&X-Goog-Expires=900&X-Goog-SignedHeaders=host&X-Goog-Signature=3622313679b9183c3f5611a6377ddf10be7f84a34b695fa05149acdf7c1a29c239a6ae46deeb6e6cc71b44c0e9597cd15956da2693ef6bc970873ae6d3a7f17f18d8ad98e7744bb6de126e30d2176c767f691c220b1d9f1cde59bb9d7047a466a5ae464d49877e840e6ffef3589057c0b7cb6b92c26a984255ca63ccab2bf30175c59e0457c283c9d8bf44461a2a1f4e2a5da23afaad78a63e2b42fbe58e8ba4b527f5e19edbcfce35b557a6f36ad0d7770b30788a57c807742662af1d5f161122e1932b8b48a697f0bcf24067a175b1c79175bbc418af5a3d64fc151938723dedbf03becf5f12df30bc7ec8d09eb321db5c62c55de4e168d8a88943eb9d7554"
+    ],
+    "project": {
+      "id": "3ade0db3-a4a5-4e7c-9a1e-c32093afa651",
+      "name": "gravity-switch",
+      "slug": "gravity-switch",
+      "ownerAccount": {
+        "id": "4c087eec-c07b-4321-8376-fbe82d39343b",
+        "name": "kkinza"
+      }
+    },
+    "distribution": "STORE",
+    "buildProfile": "production",
+    "sdkVersion": "54.0.0",
+    "appVersion": "1.0.0",
+    "appBuildVersion": "1",
+    "gitCommitHash": "7a34f7dff8051b30f4ee5a7851213091ad7f7ed4",
+    "gitCommitMessage": "gravity flip app code",
+    "priority": "NORMAL_PLUS",
+    "createdAt": "2026-03-14T03:54:46.243Z",
+    "updatedAt": "2026-03-14T03:55:48.745Z",
+    "completedAt": "2026-03-14T03:55:41.078Z",
+    "expirationDate": "2026-04-13T03:54:46.275Z",
+    "isForIosSimulator": false,
+    "metrics": {
+      "buildWaitTime": 131,
+      "buildQueueTime": 46095,
+      "buildDuration": 8292
+    }
+  }
+]
